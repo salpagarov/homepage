@@ -1,6 +1,5 @@
 ---
 title: Background & Expertise
-date: 2026-03-11
 ---
 - **Security & DevSecOps**: Security Architecture, DevSecOps Implementation (Secure SDLC), Threat Modeling, Vulnerability Auditing, Network & Infrastructure Security.
 - **Web Development**: Full-stack Development, WordPress Localization (Russia Lead), E-commerce Architecture, Social Networks, Game Development.
