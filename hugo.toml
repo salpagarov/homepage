@@ -59,7 +59,7 @@ languageName = ":uk:"
     author = "Sultan 'Sol' Salpagarov"
     description = "personal website"
     keywords = "blog,developer,personal"
-    info = ["Software Developer", "System & Security Architect"]
+    info = ["Software Developer", "System Architect", "Information Security Architect"]
 
     [[languages.en.menu.main]]
     name = "About"
