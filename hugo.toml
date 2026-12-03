@@ -59,7 +59,7 @@ languageName = ":uk:"
     author = "Sultan 'Sol' Salpagarov"
     description = "personal website"
     keywords = "blog,developer,personal"
-    info = ["Software Developer", "System Architect", "Information Security Architect"]
+    info = ["Software Developer", "System Architect", "Security Architect"]
 
     [[languages.en.menu.main]]
     name = "About"
@@ -78,7 +78,7 @@ languageName = ":ru:"
     author = "Султан 'Sol' Салпагаров"
     description = "персональный сайт"
     keywords = "developer,personal,cv"
-    info = ["Разработчик", "Архитектор ПО", "Архитектор безопасности"]
+    info = ["Разработчик", "Системный архитектор", "Архитектор безопасности"]
 
     [[languages.ru.menu.main]]
     name = "Обо мне"
