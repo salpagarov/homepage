@@ -21,7 +21,7 @@ Proven track record in leading R&D and building scalable, secure infrastructures
 - Conducted manual and automated security audits
 - Executed threat modeling and penetration testing
 
-**Chief Project Engineer** at Advanced System Technologies | Feb 2019 – May 2024
+**Chief Project Engineer** at **Advanced System Technologies** | Feb 2019 – May 2024
 
 - Designed system architecture
 - Managed teams up to 10 people
@@ -29,19 +29,19 @@ Proven track record in leading R&D and building scalable, secure infrastructures
 - Authored technical specifications and project documentation
 - Maintained client communications
 
-**Chief Architect** at RASMART Blockchain Platform | Aug 2018 – Nov 2018
+**Chief Architect** at **RASMART Blockchain Platform** | Aug 2018 – Nov 2018
 
 - Designed architecture: network model, DB, sync logic, cryptography, APIs
 - Authored technical documentation
 - Selected technology stack
 - Supervised developers
 
-**Architect** at CREDITS Blockchain Platform | Apr 2018 – Jul 2018
+**Architect** at **CREDITS Blockchain Platform** | Apr 2018 – Jul 2018
 
 - Developed network architecture, consensus protocols, and data validation mechanisms
 - Authored project documentation and technical specifications
 
-**Information Security Specialist** | **Credit Bank of Moscow (CBM)** | Jan 2014 – Mar 2018
+**Information Security Specialist** at **Credit Bank of Moscow (CBM)** | Jan 2014 – Mar 2018
 
 - Reviewed technical specifications for regulatory and practical security compliance
 - Implemented NGFW, SIEM, DLP systems (MaxPatrol, QRadar, Fortinet, HP Fortify)
@@ -49,11 +49,11 @@ Proven track record in leading R&D and building scalable, secure infrastructures
 - Built layered defense for legacy systems
 - Led vulnerability testing and incident response team
 
-**Senior Web Applications Support Specialist** at Tinkoff Credit Systems | Jul 2011 – Jan 2014
+**Senior Web Applications Support Specialist** at **Tinkoff Credit Systems** | Jul 2011 – Jan 2014
 
 - Provided second-line support for online banking: bug reproduction, task triage, user feedback analysis
 
-**CTO** at Summa Technologies | May 2011 – Jul 2011
+**CTO** at **Summa Technologies** | May 2011 – Jul 2011
 
 - Led architecture, tech stack selection, and high-load component development for medical startup
 - Conducted security audits
@@ -62,7 +62,9 @@ Proven track record in leading R&D and building scalable, secure infrastructures
 
 **Earlier Experience** | 1996–2010  
 
-- CRM/Backend development, web architecture, and IT management with a strong commitment to academic instruction at both school and university levels.
+- CRM Frontend and Backend development
+- web architecture
+- IT management with a strong academic commitment at school and university levels.
 
 ## EDUCATION
 
